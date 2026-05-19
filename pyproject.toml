@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "health-app"
+version = "0.1.0"
+description = "Health App with FastAPI and Docker"
+authors = ["Mustafa Ali <your-email@example.com>"]
+readme = "README.md"
+packages = [{include = "health_app", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+fastapi = "^0.136.1"
+uvicorn = "^0.46.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^9.0.3"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
